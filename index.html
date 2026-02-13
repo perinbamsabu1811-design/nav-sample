@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navbar & Hero Section Code Explanation Module</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white p-8">
+
+<h1 class="text-3xl font-bold text-center mb-10">Navbar & Hero Section Code Explanation Module</h1>
+
+<!-- SECTION 1 -->
+<div class="mb-12 p-6 rounded-2xl bg-white/10 backdrop-blur-lg border border-white/20">
+<h2 class="text-cyan-400 text-xl mb-3">SECTION 1 — Navbar Layout using Flexbox</h2>
+
+<p class="mb-2 font-semibold">FULL WORKING CODE:</p>
+<div class="bg-gray-700 p-4 rounded-lg font-mono whitespace-pre-wrap text-sm">
+&lt;nav class="navbar"&gt;
+  &lt;h2&gt;ARIZE&lt;/h2&gt;
+  &lt;ul class="nav-links"&gt;
+    &lt;li&gt;Home&lt;/li&gt;
+    &lt;li&gt;About&lt;/li&gt;
+    &lt;li&gt;Contact&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;
+
+&lt;style&gt;
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+}
+&lt;/style&gt;
+</div>
+
+<p class="mt-4 font-semibold">SELECTOR FOCUS:</p>
+<div class="bg-gray-700 p-4 rounded-lg font-mono whitespace-pre-wrap text-sm">
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+}
+</div>
+
+<p class="mt-2">• This turns the navbar into a horizontal layout so logo and links sit in one line.</p>
+<p>• justify-content pushes logo left and menu right while align-items centers them vertically.</p>
+
+<div class="mt-6 p-4 bg-slate-950 rounded-xl">
+<style>
+.demo1 .navbar{display:flex;justify-content:space-between;align-items:center;padding:15px 40px;background:#020617;color:white}
+</style>
+<div class="demo1">
+<nav class="navbar">
+<h2>ARIZE</h2>
+<ul class="flex gap-6"><li>Home</li><li>About</li><li>Contact</li></ul>
+</nav>
+</div>
+</div>
+</div>
+
+<!-- SECTION 2 -->
+<div class="mb-12 p-6 rounded-2xl bg-white/10 backdrop-blur-lg border border-white/20">
+<h2 class="text-cyan-400 text-xl mb-3">SECTION 2 — Navbar Links Layout</h2>
+<p class="mb-2 font-semibold">FULL WORKING CODE:</p>
+<div class="bg-gray-700 p-4 rounded-lg font-mono whitespace-pre-wrap text-sm">
+.nav-links{
+  display:flex;
+  list-style:none;
+  gap:25px;
+}
+</div>
+
+<p class="mt-4 font-semibold">SELECTOR FOCUS:</p>
+<div class="bg-gray-700 p-4 rounded-lg font-mono whitespace-pre-wrap text-sm">
+.nav-links{
+  display:flex;
+  list-style:none;
+  gap:25px;
+}
+</div>
+
+<p class="mt-2">• display:flex places all li items side by side.</p>
+<p>• gap automatically creates equal spacing without margin.</p>
+
+<div class="mt-6 p-4 bg-slate-950 rounded-xl">
+<style>
+.demo2 ul{display:flex;list-style:none;gap:25px;color:white}
+</style>
+<div class="demo2">
+<ul><li>Home</li><li>Services</li><li>Contact</li></ul>
+</div>
+</div>
+</div>
+
+<!-- SECTION 3 -->
+<div class="mb-12 p-6 rounded-2xl bg-white/10 backdrop-blur-lg border border-white/20">
+<h2 class="text-cyan-400 text-xl mb-3">SECTION 3 — Link Hover Effect</h2>
+<p class="mb-2 font-semibold">FULL WORKING CODE:</p>
+<div class="bg-gray-700 p-4 rounded-lg font-mono whitespace-pre-wrap text-sm">
+.nav-links li:hover{
+  color:cyan;
+  letter-spacing:2px;
+}
+</div>
+
+<p class="mt-4 font-semibold">SELECTOR FOCUS:</p>
+<div class="bg-gray-700 p-4 rounded-lg font-mono whitespace-pre-wrap text-sm">
+li:hover{
+  color:cyan;
+  letter-spacing:2px;
+}
+</div>
+
+<p class="mt-2">• :hover activates when mouse enters the element.</p>
+<p>• letter-spacing gives interactive visual feedback.</p>
+
+<div class="mt-6 p-4 bg-slate-950 rounded-xl">
+<style>
+.demo3 li:hover{color:cyan;letter-spacing:2px}
+</style>
+<div class="demo3">
+<ul class="flex gap-6"><li>Hover Me</li><li>Hover Me</li></ul>
+</div>
+</div>
+</div>
+
+<!-- SECTION 4 -->
+<div class="mb-12 p-6 rounded-2xl bg-white/10 backdrop-blur-lg border border-white/20">
+<h2 class="text-cyan-400 text-xl mb-3">SECTION 4 — Navbar Button Hover</h2>
+<p class="mb-2 font-semibold">FULL WORKING CODE:</p>
+<div class="bg-gray-700 p-4 rounded-lg font-mono whitespace-pre-wrap text-sm">
+.nav-btn:hover{
+  transform:scale(1.1);
+}
+</div>
+
+<p class="mt-4 font-semibold">SELECTOR FOCUS:</p>
+<div class="bg-gray-700 p-4 rounded-lg font-mono whitespace-pre-wrap text-sm">
+.nav-btn:hover{
+  transform:scale(1.1);
+}
+</div>
+
+<p class="mt-2">• scale enlarges the element smoothly.</p>
+<p>• transform is GPU accelerated for better animation.</p>
+
+<div class="mt-6 p-4 bg-slate-950 rounded-xl">
+<style>
+.demo4 button:hover{transform:scale(1.1)}
+</style>
+<div class="demo4">
+<button class="px-6 py-2 bg-cyan-500 rounded">Login</button>
+</div>
+</div>
+</div>
+
+<!-- SECTION 5 -->
+<div class="mb-12 p-6 rounded-2xl bg-white/10 backdrop-blur-lg border border-white/20">
+<h2 class="text-cyan-400 text-xl mb-3">SECTION 5 — Hero Layout</h2>
+<p class="mb-2 font-semibold">FULL WORKING CODE:</p>
+<div class="bg-gray-700 p-4 rounded-lg font-mono whitespace-pre-wrap text-sm">
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-around;
+  height:100vh;
+}
+</div>
+
+<p class="mt-4 font-semibold">SELECTOR FOCUS:</p>
+<div class="bg-gray-700 p-4 rounded-lg font-mono whitespace-pre-wrap text-sm">
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-around;
+  height:100vh;
+}
+</div>
+
+<p class="mt-2">• display:flex creates two column layout.</p>
+<p>• align-items centers text and image vertically.</p>
+
+<div class="mt-6 p-4 bg-slate-950 rounded-xl">
+<style>
+.demo5 .hero{display:flex;align-items:center;justify-content:space-around;height:200px;color:white}
+</style>
+<div class="demo5">
+<div class="hero">
+<div><h2>Welcome</h2></div>
+<img src="https://picsum.photos/120" />
+</div>
+</div>
+</div>
+</div>
+
+<!-- SECTION 6 -->
+<div class="mb-12 p-6 rounded-2xl bg-white/10 backdrop-blur-lg border border-white/20">
+<h2 class="text-cyan-400 text-xl mb-3">SECTION 6 — Hero Button Hover</h2>
+<p class="mb-2 font-semibold">FULL WORKING CODE:</p>
+<div class="bg-gray-700 p-4 rounded-lg font-mono whitespace-pre-wrap text-sm">
+.hero-btn:hover{
+  box-shadow:0px 0px 15px cyan;
+  transform:translateY(-5px);
+}
+</div>
+
+<p class="mt-4 font-semibold">SELECTOR FOCUS:</p>
+<div class="bg-gray-700 p-4 rounded-lg font-mono whitespace-pre-wrap text-sm">
+.hero-btn:hover{
+  box-shadow:0px 0px 15px cyan;
+  transform:translateY(-5px);
+}
+</div>
+
+<p class="mt-2">• box-shadow creates glow effect.</p>
+<p>• translateY lifts button upward.</p>
+
+<div class="mt-6 p-4 bg-slate-950 rounded-xl">
+<style>
+.demo6 button:hover{box-shadow:0px 0px 15px cyan;transform:translateY(-5px)}
+</style>
+<div class="demo6">
+<button class="px-6 py-3 bg-cyan-500 rounded">Get Started</button>
+</div>
+</div>
+</div>
+
+<!-- SECTION 7 -->
+<div class="mb-12 p-6 rounded-2xl bg-white/10 backdrop-blur-lg border border-white/20">
+<h2 class="text-cyan-400 text-xl mb-3">SECTION 7 — Image Hover Zoom</h2>
+<p class="mb-2 font-semibold">FULL WORKING CODE:</p>
+<div class="bg-gray-700 p-4 rounded-lg font-mono whitespace-pre-wrap text-sm">
+img:hover{
+  transform:scale(1.1);
+}
+</div>
+
+<p class="mt-4 font-semibold">SELECTOR FOCUS:</p>
+<div class="bg-gray-700 p-4 rounded-lg font-mono whitespace-pre-wrap text-sm">
+img:hover{
+  transform:scale(1.1);
+}
+</div>
+
+<p class="mt-2">• scale increases size smoothly.</p>
+<p>• layout remains unaffected.</p>
+
+<div class="mt-6 p-4 bg-slate-950 rounded-xl">
+<style>
+.demo7 img:hover{transform:scale(1.1)}
+</style>
+<div class="demo7">
+<img src="https://picsum.photos/150" />
+</div>
+</div>
+</div>
+
+</body>
+</html>
